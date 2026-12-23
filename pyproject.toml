@@ -8,8 +8,8 @@ version = "1.2.0"
 description = "Research-only A-share cointegration and pairs-trading skill"
 readme = "README.md"
 requires-python = ">=3.11,<3.13"
-license = "MIT"
-license-files = ["LICENSE"]
+license = "GPL-3.0-only"
+license-files = ["LICENSE", "LICENSE-MIT"]
 dependencies = [
   "pandas==2.2.3",
   "numpy==1.26.4",
