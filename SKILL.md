@@ -1,6 +1,7 @@
 ---
 name: simons-pairs-trading
 description: "Screen and audit reproducible, research-only A-share pairs with adjusted PandaData prices, same-industry Engle-Granger tests, Benjamini-Hochberg FDR, formation-only clustering, rolling backtests, conservative gates, and z-score diagnostics. Use for cointegration screening, mean-reversion backtests, pair diagnostics, or research signals."
+license: GPL-3.0-only
 ---
 
 # A 股协整配对交易研究
@@ -156,3 +157,7 @@ python -m compileall -q scripts tests
 ```
 
 测试通过只说明程序行为符合研究约定，不说明策略有效或适合实盘。服务方 HTTPS 地址、认证或数据授权缺一时，停止真实数据命令。统计定义见 `references/methodology.md`，使用示例见 `examples/01_daily_signal.md`。
+
+## 运行与维护
+
+QuantSkills 发布维护者为 abgyjaguo。请保留完整仓库，按照 [运行说明](agents/portable-loader.md) 使用同一套脚本。数据来源、参数和适用假设见 [项目说明](README.md)。数据缺失、样本选择和交易成本会限制结论的适用范围。仅供研究与教育，使用前请核对数据授权与风险，不构成投资建议。

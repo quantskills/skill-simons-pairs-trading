@@ -20,7 +20,7 @@
 
 ![CI](https://github.com/quantskills/skill-simons-pairs-trading/actions/workflows/ci.yml/badge.svg?branch=main)
 ![Python](https://img.shields.io/badge/Python-3.11%20%7C%203.12-3776AB)
-![License](https://img.shields.io/badge/License-MIT-green)
+![License](https://img.shields.io/badge/License-GPL--3.0--only-green)
 
 ## 这个仓库做什么
 
@@ -245,4 +245,10 @@ python -m compileall -q scripts tests
 
 ## License
 
-本项目采用 [MIT License](LICENSE)。
+本发行包采用 [GPL-3.0-only](LICENSE)。
+
+## 发行与维护
+
+本发行包按 [GPL-3.0-only](LICENSE) 分发。原项目的 [MIT](LICENSE-MIT) 许可与版权声明保留。第三方依赖和数据仍受各自条款约束。QuantSkills 发布维护者为 [abgyjaguo](https://github.com/abgyjaguo)。
+
+[English](README.en.md) · [Cursor、Claude Code、Codex、Hermes 与 OpenClaw 加载说明](agents/portable-loader.md)
